@@ -3,14 +3,13 @@ This is a project for testing and polishing AI-first development strategies. The
 2. Define Epic tasks and add them to a new Milestone
 3. Ask your AI Agents to help with defining Features for each Epic
 4. Run your Agents to implement all you have added
-5. Review, see the result on a stage environment, add more issues if needed
+5. Review, see the result on a stage environment, add more GitHub Issues if needed
 5. When everything is done, make a Release, close the Milestone
 
 ```mermaid
 flowchart LR
-  Pre[Previous Release] --> Wiki
-
-  subgraph Milestone  
+  subgraph Milestone
+    direction TD 
     subgraph Humans[Humans only]
       Wiki[Edit Wiki, the source of truth] --> Epic[Epic issues]
     end
@@ -23,13 +22,13 @@ flowchart LR
     subgraph Humans2[Humans only]
       Tasks --> Review
     end
+    Review --> Humans
   end 
-
-  Review --> Release
-  Review --> Humans
-
-
   
+  Start:::hidden ~~~ Pre[Previous Release]
+  Pre --> Milestone
+  Milestone --> NewRelease[New release]
+
   classDef hidden display:none;
 ``` 
 
@@ -50,11 +49,11 @@ Should contain:
 	- Data
 	- Platform
 
-# Issues
+# GitHub Issues
 
 ```mermaid
 flowchart LR
-  subgraph Milestone
+  subgraph GitHub Issues
     direction TB
     Epics --> Features
     Features --> Tasks

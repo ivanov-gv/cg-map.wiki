@@ -2,9 +2,9 @@ This is a project for testing and polishing AI-first development strategies. The
 1. Edit Wiki, add everything you want to change in the project
 2. Define Epic tasks and add them to a new Milestone
 3. Ask your AI Agents to help with defining Features for each Epic
-4. Run your Agents to implement all you have added
-5. Review, see the result on a stage environment, add more GitHub Issues if needed
-5. When everything is done, make a Release, close the Milestone
+4. Run your Agents to implement everything you have added
+5. Review, see the result in a staging environment, add more GitHub Issues if needed
+6. When everything is done, make a Release, close the Milestone
 
 ```mermaid
 flowchart LR
@@ -36,13 +36,13 @@ flowchart LR
 
 The single source of truth about the project. The place where every idea is written.
 
-Should contain:
+It should contain:
 - Home - "what is it about?"
-- Getting started - on-boarding
+- Getting started - onboarding
 - Docs - every document about the project as a whole
   - Management
   - Development
-- Per project docs
+- Per-project docs
 	- Web app
 	- Editor
 	- Core
@@ -70,22 +70,22 @@ flowchart LR
 
 Every issue must have:
 - Type
-- Label with a project it is attached to
+- A label with the project it is attached to
 - Proper hierarchy
 
 ## Epics
 - No attached pull requests
-- Never has a parent
-- Only has features as children
-- Imported into Overview project
+- Never have a parent
+- Only have Features as children
+- Imported into the Overview project
 
 ## Features
 - May have a separate git branch for development
 - Always have a parent issue of type Epic
 - May have only Tasks or Bugs as children
-- If the parent Epic has a git branch, the Feature must have a pull request to the branch
+- If the parent Epic has a git branch, the Feature must have a pull request to that branch
 
-## Task or Bugs
+## Tasks or Bugs
 - May only have a Feature as a parent issue
-- May only have sub-tasks as children issues
+- May only have sub-tasks as child issues
 

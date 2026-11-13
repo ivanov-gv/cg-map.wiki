@@ -1,0 +1,140 @@
+# Devices to support
+
+- Desktop
+- Mobile
+- Flip - a small cover screen of a flip phone, e.g. Samsung Flip series.
+
+# Components
+
+## Map
+
+A map containing all elements required by the Discovery user journey (see [[Web app]]).
+
+Has:
+- a standard scale bar in the bottom-left corner
+
+Does not have:
+- Floating info sign 'Open Street Map Contributor' 
+
+Shown on all device types, fills the screen entirely. 
+
+## Search bar and left dock menu button
+
+A hamburger menu button for opening the left doc, followed by a horizontal search bar. Located in the top-left corner of the screen. The search bar has a hint 'Search places...' with a magnifying glass icon. Under the bar there is a row of floating buttons for filtering by category.
+
+With no search result:
+
+```
+┌─────┬─────────────────────────────────────────┐
+│  =  │ ⌕  Search places...                     │
+└─────┴─────────────────────────────────────────┘
+(Category 1) (Category 2) (Category 3) (Cate) ... *scrollable*
+```
+
+With a search results:
+
+```
+┌─────┬──────────────────────────────────┐
+│  =  │ ⌕  *Search query*           ( x )│
+├─────┴──────────────────────────────────┤
+│(Category 1)(Category 2)(Category 1)(C..│
+├────────────────────────────────────────┤
+│                                        │
+│  Search result 1                       │
+│  ───────────────────────────────────   │
+│  Search result 2                       │
+│  ───────────────────────────────────   │
+│  Search result 3                       │
+│  ───────────────────────────────────   │
+│  Search result 4                       │
+│  ───────────────────────────────────   │
+│  Search result 5                       │
+│                                        │
+│             ↕ *Scrollable*             │
+│                                        │
+└────────────────────────────────────────┘
+```
+
+### Desktop
+
+Shown as explained. 
+
+### Mobile
+
+```
+┌─────┬─────────────────────────────────┐
+│  =  │ ()  Search places...            │
+└─────┴─────────────────────────────────┘
+```
+
+The row of button is hidden for saving space. The bar spans the full width of the screen.
+
+### Flip
+
+```
+┌───┐
+│ = │
+└───┘
+```
+
+Shown only as the button for saving space.
+
+## GPS position button
+
+Bottom-right corner. On a click moves the map to the current GPS location and activates following the location, until clicked again or the map movement. 
+
+Has:
+- GPS location icon
+- Location-following status shown by its color
+- GPS availability status shown by its icon 
+
+Does not have:
+- Zoom buttons
+
+Shown on every device type. Part of the Discovery user journey - must be visible on the main screen, but can be hidden behind other elements of other user journeys.
+
+## Left dock
+
+Shows additional functionality, hidden to save space on the main screen.
+
+```
+┌─────┬──────────────────────────────────┐
+│  =  │ ⌕  Search places...              │
+├─────┴──────────────────────────────────┤
+│(Category 1)(Category 2)(Category 1)(C..│
+├────────────────────────────────────────┤
+│                                        │
+│  Search result 1                       │
+│  ───────────────────────────────────   │
+│  Search result 2                       │
+│  ───────────────────────────────────   │
+│  Search result 3                       │
+│  ───────────────────────────────────   │
+│  Search result 4                       │
+│  ───────────────────────────────────   │
+│  Search result 5                       │
+│                                        │
+│             ↕ Scrollable               │
+│                                        │
+├────────────────────────────────────────┤
+│  ┌────────────────┐ ┌───────────────┐  │
+│  │   Satellite    │ │   Transport   │  │
+│  └────────────────┘ └───────────────┘  │
+│  ┌──────────────────────────────────┐  │
+│  │      Download for offline use    │  │
+│  └──────────────────────────────────┘  │
+└────────────────────────────────────────┘
+```
+
+Has:
+- Search bar (see 'Search bar and left dock menu button')
+- A list of places 
+  - The closest ones to the current area of the map 
+  - ... filtered by the chosen category, if clicked
+  - ... filtered by the search query, if searched 
+- Layer picker
+- 'Download for offline use' button
+
+### On Mobile and Flip
+
+Fills the whole screen. 

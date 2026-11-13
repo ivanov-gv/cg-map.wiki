@@ -1,4 +1,92 @@
 This is a project for testing and polishing AI-first development strategies. The workflow is:
+1. Edit Wiki, add everything you want to change in the project
+2. Define Epic tasks and add them to a new Milestone
+3. Ask your AI Agents to help with defining Features for each Epic
+4. Run your Agents to implement all you have added
+5. Review, see the result on a stage environment, add more issues if needed
+5. When everything is done, make a Release, close the Milestone
 
 ```mermaid
+flowchart LR
+  Pre[Previous Release] --> Wiki
+
+  subgraph Milestone  
+    subgraph Humans[Humans only]
+      Wiki[Edit Wiki, the source of truth] --> Epic[Epic issues]
+    end
+
+    subgraph Agents[Agents mostly]
+      Epic --> Features[Feature issues]
+      Features --> Tasks[Tasks, Bugs, Sub-tasks]
+    end
+
+    subgraph Humans2[Humans only]
+      Tasks --> Review
+    end
+  end 
+
+  Review --> Release
+  Review --> Humans
+
+
+  
+  classDef hidden display:none;
 ``` 
+
+# Wiki
+
+The single source of truth about the project. The place where every idea is written.
+
+Should contain:
+- Home - "what is it about?"
+- Getting started - on-boarding
+- Docs - every document about the project as a whole
+  - Management
+  - Development
+- Per project docs
+	- Web app
+	- Editor
+	- Core
+	- Data
+	- Platform
+
+# Issues
+
+```mermaid
+flowchart LR
+  subgraph Milestone
+    direction TB
+    Epics --> Features
+    Features --> Tasks
+    Features --> Bugs
+  end
+  
+  Start:::hidden ~~~ Wiki
+  Wiki[Wiki change] --> Milestone
+  Milestone --> Release
+  Release --> Wiki
+
+  classDef hidden display:none;
+```
+
+Every issue must have:
+- Type
+- Label with a project it is attached to
+- Proper hierarchy
+
+## Epics
+- No attached pull requests
+- Never has a parent
+- Only has features as children
+- Imported into Overview project
+
+## Features
+- May have a separate git branch for development
+- Always have a parent issue of type Epic
+- May have only Tasks or Bugs as children
+- If the parent Epic has a git branch, the Feature must have a pull request to the branch
+
+## Task or Bugs
+- May only have a Feature as a parent issue
+- May only have sub-tasks as children issues
+

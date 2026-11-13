@@ -53,7 +53,7 @@ Should contain:
 
 ```mermaid
 flowchart LR
-  subgraph GitHub Issues
+  subgraph Issues [GitHub Issues]
     direction TB
     Epics --> Features
     Features --> Tasks
@@ -61,9 +61,9 @@ flowchart LR
   end
   
   Start:::hidden ~~~ Wiki
-  Wiki[Wiki change] --> Milestone
-  Milestone --> Release
-  Release --> Wiki
+  Wiki[Wiki change] --> Issues
+  Issues --> Review
+  Review --> Wiki
 
   classDef hidden display:none;
 ```

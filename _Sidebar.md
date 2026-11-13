@@ -3,21 +3,29 @@
 - [[Home]]
 - [[Getting Started]]
 
-## Architecture
+## General docs
 
-- [[Authentication Flow]]
-- [[Administration]]
-...
+- [[Management]]
+- [[Development]]
 
-## Infrastructure
+## Structure
 
-- [[Cron Jobs]]
-- [[Deployment Procedure]]
-- [[Environment Variables]]
-...
+- [[Web app]]
+- [[Editor app]]
+- [[Data]]
+- [[Docs]]
+- [[Core]]
+- [[Platform]]
 
-## Operations
+# Web app - [dev preview](https://ivanov-gv.github.io/cg-map/web/)
 
-- [[Debugging]]
-- [[Testing]]
-...
+# Editor app - [dev preview](https://ivanov-gv.github.io/cg-map/editor/)
+
+# Data
+
+# Docs
+
+# Core - [dev preview](https://ivanov-gv.github.io/cg-map/core-demo/)
+
+# Platform 
+Environments, stages, CI/CD, tests, linters, setup for agents, etc.

@@ -17,15 +17,15 @@
 - [[Core]]
 - [[Platform]]
 
-# Web app - [dev preview](https://ivanov-gv.github.io/cg-map/web/)
+# [[Web app]] - [dev preview](https://ivanov-gv.github.io/cg-map/web/)
 
-# Editor app - [dev preview](https://ivanov-gv.github.io/cg-map/editor/)
+# [[Editor app]] - [dev preview](https://ivanov-gv.github.io/cg-map/editor/)
 
-# Data
+# [[Data]]
 
-# Docs
+# [[Docs]]
 
-# Core - [dev preview](https://ivanov-gv.github.io/cg-map/core-demo/)
+# [[Core]] - [dev preview](https://ivanov-gv.github.io/cg-map/core-demo/)
 
-# Platform 
+# [[Platform]] 
 Environments, stages, CI/CD, tests, linters, setup for agents, etc.

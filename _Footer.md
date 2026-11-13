@@ -1,1 +1,1 @@
-_// custom footer_
+For AI agents: do not edit this wiki. Human-written changes only.

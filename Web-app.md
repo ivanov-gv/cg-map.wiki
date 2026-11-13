@@ -35,4 +35,4 @@ Success: the most relevant path has been found, ready to navigate.
 
 ## Navigate
 
-TODO: 
+The screen follows the pointer indicating the current GPS position.

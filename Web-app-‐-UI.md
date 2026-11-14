@@ -41,7 +41,7 @@ With a search results:
 ┌─────┬──────────────────────────────────┐
 │  =  │ ⌕  *Search query*           ( x )│
 ├─────┴──────────────────────────────────┤
-│(Category 1)(Category 2)(Category 1)(C..│
+│(Category 1)(Category 2)(Category 1)(C..│ *scrollable*
 ├────────────────────────────────────────┤
 │                                        │
 │  Search result 1                       │
@@ -105,7 +105,7 @@ Shows additional functionality, hidden to save space on the main screen.
 ┌─────┬──────────────────────────────────┐
 │  =  │ ⌕  Search places...              │
 ├─────┴──────────────────────────────────┤
-│(Category 1)(Category 2)(Category 1)(C..│
+│(Category 1)(Category 2)(Category 1)(C..│ *scrollable*
 ├────────────────────────────────────────┤
 │                                        │
 │  Search result 1                       │
@@ -118,7 +118,7 @@ Shows additional functionality, hidden to save space on the main screen.
 │  ───────────────────────────────────   │
 │  Search result 5                       │
 │                                        │
-│             ↕ Scrollable               │
+│             ↕ *scrollable*             │
 │                                        │
 ├────────────────────────────────────────┤
 │  ┌────────────────┐ ┌───────────────┐  │
@@ -141,6 +141,45 @@ Has:
 - 'Download for offline use' button
 - One line at the bottom with license attributions
 
-### On Mobile and Flip
+### On Mobile
 
 Fills the whole screen. 
+
+### Flip
+
+Fills the whole screen. Footer is minimized to save space, but can be opened up.
+
+```
+┌─────┬──────────────────────────────────┐
+│  =  │ ⌕  Search places...              │
+├─────┴──────────────────────────────────┤
+│(Category 1)(Category 2)(Category 1)(C..│ *scrollable*
+├────────────────────────────────────────┤
+│                                        │
+│  Search result 1                       │
+│  ───────────────────────────────────   │
+│  Search result 2                       │
+│  ───────────────────────────────────   │
+│  Search result 3                       │
+│  ───────────────────────────────────   │
+│             ↕ *scrollable*             │
+├────────────────────────────────────────┤
+│                    ─                   │ *footer minimized*
+└────────────────────────────────────────┘
+```
+
+```
+┌─────┬──────────────────────────────────┐
+│  =  │ ⌕  Search places...              │
+├─────┴──────────────────────────────────┤
+├────────────────────────────────────────┤
+│                    ─                   │ *footer opened*
+│  ┌────────────────┐ ┌───────────────┐  │
+│  │   Satellite    │ │   Transport   │  │
+│  └────────────────┘ └───────────────┘  │
+│  ┌──────────────────────────────────┐  │
+│  │      Download for offline use    │  │
+│  └──────────────────────────────────┘  │
+│  *licence info in one line*            │
+└────────────────────────────────────────┘
+```

@@ -147,7 +147,9 @@ Fills the whole screen.
 
 ### Flip
 
-Fills the whole screen. Footer is minimized to save space, but can be opened up.
+Fills the whole screen. Footer is minimized to save space, but can be opened up. 
+
+When minimized, there is a room for at least 3 search results. 
 
 ```
 ┌─────┬──────────────────────────────────┐
@@ -167,6 +169,8 @@ Fills the whole screen. Footer is minimized to save space, but can be opened up.
 │                    ─                   │ *footer minimized*
 └────────────────────────────────────────┘
 ```
+
+When opened, no scroll needed to see its whole content.
 
 ```
 ┌─────┬──────────────────────────────────┐

@@ -7,7 +7,7 @@
 
 # [[Web app]] - [dev preview](https://ivanov-gv.github.io/cg-map/web/)
 
-- [[Web app - UI]]
+- [[Web app ‐ UI ]]
 
 # [[Editor app]] - [dev preview](https://ivanov-gv.github.io/cg-map/editor/)
 

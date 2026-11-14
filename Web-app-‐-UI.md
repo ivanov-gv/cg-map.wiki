@@ -10,11 +10,15 @@
 
 A map containing all elements required by the Discovery user journey (see [[Web app]]).
 
+```
+   100m
+└─────────┴───
+ OpenStreetMap
+```
+
 Has:
 - a standard scale bar in the bottom-left corner
-
-Does not have:
-- Floating info sign 'Open Street Map Contributor' 
+- an 'OpenStreetMap' line right under the scale bar, with the same background as the bar, consistent font and color. Height is half the height of the scale bar. 
 
 Shown on all device types, fills the screen entirely. 
 
@@ -123,6 +127,7 @@ Shows additional functionality, hidden to save space on the main screen.
 │  ┌──────────────────────────────────┐  │
 │  │      Download for offline use    │  │
 │  └──────────────────────────────────┘  │
+│  *licence info in one line*            │
 └────────────────────────────────────────┘
 ```
 
@@ -134,6 +139,7 @@ Has:
   - ... filtered by the search query, if searched 
 - Layer picker
 - 'Download for offline use' button
+- One line at the bottom with license attributions
 
 ### On Mobile and Flip
 

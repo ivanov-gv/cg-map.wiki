@@ -19,4 +19,4 @@
 
 # [[Platform]] 
 
-- [[Platform - CI CD]]
+- [[Platform - CI CD ]]

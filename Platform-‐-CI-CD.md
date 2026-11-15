@@ -29,7 +29,7 @@ Currently, we only have GitHub Pages as a Dev environment, with no staging, pre-
 
 - Is a GitHub Pages environment available at https://ivanov-gv.github.io/cg-map/
 - CI workflow - runs on every commit to the default branch, builds the page with `actions/upload-pages-artifact`
-- CD workflow - runs on the `page_build` event, deploys the page with `actions/deploy-pages`
+- CD workflow - deploys the page with `actions/deploy-pages`
 
 ## Pull request
 

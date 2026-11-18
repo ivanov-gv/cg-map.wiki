@@ -6,8 +6,6 @@
 
 # Components
 
-[![Flip — main screen](images/flip-main.png)](https://www.figma.com/design/0miE9bYCUHcmoBFDfbK5r2?node-id=1-96)
-
 ## Map
 
 A map containing all elements required by the Discovery user journey (see [[Web app]]).

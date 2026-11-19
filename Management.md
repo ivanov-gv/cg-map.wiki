@@ -91,6 +91,6 @@ Every issue must have:
 
 # Pull requests
 
-- Each Feature has it's own pull request
+- Each Feature has its own pull request
 - Pull request must be marked as draft if not ready for review
 - Several Features under one Epic should be combined in a stack to be merged together

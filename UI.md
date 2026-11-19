@@ -19,9 +19,9 @@ Success: a clear overview of the area, informative and not cluttered.
 ## Understand
 
 A user finds something in the Discover step and wants to learn more by:
-- Clicking on a building - show its detailed info: contour, entrances, additional info about POIs inside, address, etc.
-- Clicking on a point on the map - location, nearest address, available info.
-- Clicking on a POI, e.g. a business - name, opening hours, category, etc.
+- Click on a building - show its detailed info: contour, entrances, additional info about POIs inside, address, etc.
+- Click on a point on the map - location, nearest address, available info.
+- Click on a POI, e.g. a business - name, opening hours, category, etc.
 
 Success: the needed address/business/point has been found, ready to plan the route to the destination.
 

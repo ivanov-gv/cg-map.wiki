@@ -12,7 +12,7 @@ A user opens the map and sees:
 - Buildings - addresses, shapes, and building types must be visible by colour.
 - Topography - any height change of 5+ metres must be clearly visible. If a road or a bridge is far above the ground, it must also be visible.
 - Points of interest - businesses, landmarks, attractions, etc. Must not overcomplicate the map. A local cafe must not be visible on a country-wide scale.
-- Current position
+- Current position with an accuracy ring
 
 Success: a clear overview of the area, informative and not cluttered.
 

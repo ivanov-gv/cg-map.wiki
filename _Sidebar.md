@@ -8,7 +8,7 @@
 # [[UI]] - [dev preview](https://ivanov-gv.github.io/cg-map/web/)
 
 - [[UI]]
-- [[UI 1.General 1.Components]]
+- [UI 1.General 1.Components](UI---1.General---1.Components.md)
 - [[UI 1.General 2.Devices]]
 
 # [[Editor app]] - [dev preview](https://ivanov-gv.github.io/cg-map/editor/)

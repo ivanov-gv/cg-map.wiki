@@ -13,7 +13,8 @@ Components are described in [UI 1.General 1.Components](UI---1.General---1.Compo
 - What is tapped is what is visible: a marker selects the place, a bare building outline selects the building.
 - Pan, pinch and double-tap zoom never select anything.
 - The picked object is highlighted in red. Picking another object replaces the highlight; highlights never pile up.
-- × (or Escape) clears the highlight and keeps everything else as it was: search, category, planned route.
+- × (or Escape) clears the highlight and keeps everything else as it was: search, category, their result highlights,
+  planned route.
 
 # 1. Picked a POI
 
@@ -64,7 +65,8 @@ Search itself is described in [UI 2.Web 1.Discover](UI---2.Web---1.Discover).
          Peek                         Full + Results Strip                Fullscreen
 ```
 
-- A tap on a result keeps the Search Bubble and shows the card in Peek.
+- A tap on a result keeps the Search Bubble and shows the card in Peek. A second tap on the same result opens its card
+  into Full, like a pull-up: the bubble shrinks to the Results Strip. A tap on another result shows that one in Peek.
 - Pull up: the card goes Full and the bubble shrinks to the Results Strip. A tap on the strip brings the list back.
 - Pull up again: Fullscreen, hiding search and map.
 - Swipe down steps back the same way; from Peek it closes the card.
@@ -92,6 +94,7 @@ Peek. From here it behaves like Flow 3. The menu button brings back the same doc
 
 ## Flip
 
-Choosing a place closes the dock, shows the card in Peek and turns Icon Button into ×. × brings back dock with the query and list unchanged.
+Choosing a place closes the dock, shows the card in Peek and turns Icon Button into ×. × brings back dock with the query
+and list unchanged.
 
 A tap on the Peek card opens it in Fullscreen. × when Fullscreen brings back to the Peek. 

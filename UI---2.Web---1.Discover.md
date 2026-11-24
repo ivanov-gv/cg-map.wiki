@@ -83,8 +83,11 @@ While the keyboard is open, the bottom options hide to give the results room.
 
 ## Flip
 
-◇ Modes replaces the list with the map modes, the download button and the license line. Everything fits without
-scrolling. × Close goes back to the map and resets the dock.
+The flow has three steps: the results list, the modes panel and closing. A user presses Icon Button and here goes the first one.
+
+1. Results list. Shows search results only. If there are none, it shows "No results". It never shows map modes, the download button or the licence line. Icon Button turned into ◇ Modes state.
+2. Modes panel - the second one. It replaces the list and shows the map modes, the download button and the licence line, all visible without scrolling. Icon Button turned into × Close.
+3. Closing. × Close returns to the map and resets Icon Button to its default state.
 
 # 3. Search places
 
@@ -94,12 +97,18 @@ Choosing a result opens its place card (see [UI 2.Web 2.Understand](UI---2.Web--
 the chosen place is outside the focus zone: the inner 75% of the map area that no panel covers. If zoomed out too far,
 it also zooms in. The result list keeps its order while a place card is open.
 
-Every result visible in the current map view is highlighted. Results outside the view are not drawn, and the camera
-doesn't move to show them. Results are listed nearest first.
+Every result visible in the current map view is highlighted. This holds at every zoom: a matching place is drawn and ringed even where the map would hide places at that zoom. Results outside the view are not drawn, and the camera
+doesn't move to show them. Results are listed nearest first. 
 
-- A place: a ring around its marker.
-- A building: its whole outline.
-- An address: the outline of the building it belongs to.
+A query never hides places. Every place stays on the map, and the query only highlights its results. Only a category (other than All) filters the places on the map. Closing the list (×, Back, a map tap) with the query kept in the bar leaves the places and the highlights as they are.
+
+When any of the Category (other than All) is used or Search has a non-empty query, Highlights stay. They clear only when the query is empty and the category is All.
+
+- Place: a ring around its marker.
+- Entrance with its own address: an arrow to the entrance.
+- Building: its whole outline and arrows to its entrances.
+- Street, or any linear object: its line.
+- Municipality, city, park, or any area: itt outline .
 
 For example:
 1. The building is a result, nothing inside is - Outline only
@@ -107,7 +116,7 @@ For example:
 3. Place only - ring only. The building keeps its normal look.
 
 Search highlights are green. A picked object is red: choosing a result turns its highlight into the red selection.
-The row icon shows the kind of result: place, building or address.
+The row icon shows the kind of result: place, building, address, street, etc.
 
 ## Desktop
 

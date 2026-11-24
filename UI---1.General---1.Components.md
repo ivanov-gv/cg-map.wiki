@@ -14,7 +14,8 @@ at [Penpot](https://design.penpot.app/?screen=workspace&team-id=110d30a4-9d92-80
 ```
 
 A standard scale bar with an 'OpenStreetMap' license required line right under the scale bar, with the same background
-as the bar, consistent font and color. Height is half the height of the scale bar.
+as the bar, consistent font and color. Height is half the height of the scale bar. It is part of the map and stays in
+the bottom-left corner on every screen and never moves. Any components may cover it.
 
 ## Icon Button
 
@@ -38,6 +39,28 @@ Used to show the location service status, and to turn on location following. Sho
 starts following, a second tap stops it or any camera move by the user
 
 # Search parts
+
+## Category chip
+
+```
+┌───────┐
+│ Shops │
+└───────┘
+```
+
+## Active category chip
+
+```
+┌─────────┐
+│ Shops × │
+└─────────┘
+```
+
+A green chip with the active category and ×. × returns to All and keeps the query; a tap on the chip opens the search
+with that category. Never shown for All.
+
+When search and the dock are closed, the map alone does not say why other places are gone, so the active category stays
+visible.
 
 ## Search Bar
 
@@ -88,6 +111,8 @@ States:
 
 ### Flip
 
+Default state:
+
 ```
 ┌─────┐
 │  =  │
@@ -95,6 +120,20 @@ States:
 ```
 
 - Icon Button
+
+If Category and/or Search query is used:
+
+```
+┌─────┐ ┌──────────┐ ┌────────────┐
+│  =  │ │See & do ×│ │“Museum”   ×│
+└─────┘ └──────────┘ └────────────┘
+```
+
+- Active Category chip next to Icon Button - if a Category is used
+- Query chip - is Search query is not empty
+
+The query chip looks like a category chip, shows the query in quotes and is cut with an ellipsis. Each × clears only its
+own filter; a tap on a chip opens the dock. Both hide while the dock or a card is open.
 
 ## Search panels
 
@@ -180,17 +219,22 @@ Pulled out:
 └──────────────────────┴────────────────────┴─────────────────────┘
 ```
 
-Along the bottom of the screen. Screen-wide when the Left Dock is closed. Has a visible (x) button that closes it.
+Along the bottom of the screen, centred in the map area. Screen-wide when the Left Dock is closed. If the Search panel's
+results are covering a card - then they must end right above the card, without covering it; otherwise the results use the
+whole height. Has a visible (x) button that closes it.
 
 ### Mobile
 
-Screen-wide. Pulled out from Peek -> Full -> Fullscreen. Swipe down steps back and closes. No visible close button, keep
+Screen-wide. Pulled out from Peek -> Full -> Fullscreen: the card follows the finger through every step, and a flick
+moves one step. Swipe down steps back and closes.
+
+Peek and Full do not scroll, a pull on them moves the card. Only Fullscreen scrolls its content, and a pull down starts
+there once the content is at the top. Fullscreen -> Full slides back down from the top. No visible close button, keep
 one for screen readers.
 
 ### Flip
 
-Peek shows the header only, so the picked object stays in view. A tap opens Fullscreen. Icon Button turns into × button
-and closes on tap. No swipes.
+Peek shows the header only, so the picked object stays in view. A tap opens Fullscreen, and the Icon Button turns into × and steps back on tap (Buttons first approach). Pulls are a second way to do the same: pull up opens Fullscreen, pull down steps back (Fullscreen -> Peek -> closed). A handle shows the card can be pulled.
 
 # Dock
 
@@ -320,6 +364,7 @@ See the Penpot design.
 - Summit: dark triangle with name and height.
 
 Each has 3 states:
+
 - Default
 - Highlighted - when picked on Web app
 - Editable - when becomes editable in Editor
@@ -338,7 +383,8 @@ band is as wide as the canyon is deep. Where a bank is flat, it tapers to nothin
 
 ## Contour lines
 
-Thin and light. Every line has its height written on it with the number only. The line and its height are one unit, never apart. The digits follow the line, top facing uphill, with a small gap cut in the line under them. 
+Thin and light. Every line has its height written on it with the number only. The line and its height are one unit,
+never apart. The digits follow the line, top facing uphill, with a small gap cut in the line under them. 
 
 
 

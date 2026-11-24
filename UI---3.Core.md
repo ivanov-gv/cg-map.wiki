@@ -56,10 +56,8 @@ stairways → labels → points of interest
 
 In some corner cases this order might need to be overridden. 
 
-# Data needed
-
-- Canyon rim lines for each bank.
-- Ground heights (a terrain model) for contour lines and slope direction.
-- Summit heights checked against that data.
-
-None of these is in the data yet.
+# Data
+- Terrain: the Copernicus DEM GLO-30 (30 m), licensed by ESA with attribution. Contour lines every 20 m, sunlit and shaded slopes and ridges are derived from it in the city of Podgorica.
+- Summits: OpenStreetMap peaks with name and height, checked against the terrain. A mismatch is reported, not fixed silently.
+- Canyon rims: one line for each bank, from OpenStreetMap cliffs where they exist, from the terrain elsewhere.
+- Green areas carry a kind (park, meadow, garden, woods, sports ground, cemetery, etc.); paths carry a class (main route or trail); bridges carry their level.

@@ -114,7 +114,6 @@ On top of the map primitive states (see [UI 1.General 1.Components](UI---1.Gener
 - An address is a house number + a street, and belongs to exactly one building or entrance.
 - The street is picked from the Roads layer, never typed. Mobile lists the nearest streets first.
 - "bb", "?", "na" and similar are not house numbers. The building gets "Building has no number" instead.
-- Display number: optional, shown on the map instead of the house number.
 - Fill the gaps: a filter shows only buildings without a number. Save and next jumps to the nearest next one.
 
 # 6. Places and points

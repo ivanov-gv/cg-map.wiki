@@ -12,6 +12,7 @@ The requirements below come from the repo: `docs/ui-ux/user-stories/plan.md`.
 - Start planning on purpose. Looking at a place never starts a trip by itself.
 - Switch the map view (default, Transport, Satellite) without losing the From / To points or the chosen route.
 - Set and change From and To separately: a place, a picked point on the map, or a building entrance.
+- If a user sets To before setting From - departure point is taken from their current location
 - Build a route on foot, by public transport or by car. Show the calculating, result and failure states.
 - Compare the options by how hard the trip is, how the endpoints are reached and what is known to be missing, then
   pick one.

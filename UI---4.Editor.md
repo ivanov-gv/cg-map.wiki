@@ -15,13 +15,13 @@ Everything that is on the map is editable. Read-only data is a gap in the data, 
 ## Desktop
 
 ```
-┌─────────────────────────────┐                             ┌──────────────────┐
-│ ◈ Layers   Tools   Changes  │                             │ □ Buildings    ⌄ │
-└─────────────────────────────┘                             └──────────────────┘
-┌──────────────┐                                            ┌──────────────────┐
-│ Layers       │                                            │ *kind*           │
-│ *panel*      │              *map*                         │ * OBJECT NAME *  │
-│              │                                            │ *inspector*      │
+┌────────────────────────────────────────┐                  ┌──────────────────┐           
+│ ◈ Layer: Buildings    Tools   Changes  │                  │ *kind*           │ 
+└────────────────────────────────────────┘                  │ * OBJECT NAME *  │           
+┌──────────────┐                                            │ *inspector*      │
+│ Layers       │                                            │                  │
+│ *panel*      │              *map*                         │                  │
+│              │                                            │                  │
 │              │                                            │                  │
 │              │                                            ├──────────────────┤
 │              │                                            │ (Cancel) (Apply) │
@@ -29,21 +29,20 @@ Everything that is on the map is editable. Read-only data is a gap in the data, 
 ```
 
 - Toolbar top-left: Layers, Tools, Changes. Each opens a panel on the left.
-- Current layer top-right ("Browse" when none).
 - The picked object opens the inspector on the right, with Cancel / Apply pinned at the bottom.
 
 ## Mobile
 
 ```
 ┌───────────────────────────┐
-│             □ Buildings ⌄ │
+│                           │
 │                           │
 │          *map*            │
 ├───────────────────────────┤
 │ *bottom sheet*            │
 │ (Cancel) (Apply)          │
 ├───────────────────────────┤
-│ Layers   Tools   Changes  │
+│ Buildings ⌄ Tools Changes │
 └───────────────────────────┘
 ```
 
@@ -60,8 +59,6 @@ Exactly one layer is active. The others stay visible as context. Changing layers
 - View: Satellite (to finish field sketches)
 
 # Object states
-
-On top of the map primitive states (see [UI 1.General 1.Components](UI---1.General---1.Components#Map-Primitives)):
 
 - Editable: every object of the active layer, green outline.
 - Highlighted: the picked object, red.
@@ -118,7 +115,7 @@ On top of the map primitive states (see [UI 1.General 1.Components](UI---1.Gener
 
 # 6. Places and points
 
-- A place sits inside a building (shop, café, office). A point stands on its own (monument, viewpoint, gate).
+- A place may sit inside a building (shop, café, office). A point may stand on its own (monument, viewpoint, gate).
 - Fields: name, name in English, category, kind, from which zoom it shows (sights can be landmarks), address,
   contacts, opening hours.
 - Opening hours: presets (every day, weekdays + weekend, 24/7, closed), day groups, breaks, public holidays. Stored in
@@ -152,7 +149,7 @@ On top of the map primitive states (see [UI 1.General 1.Components](UI---1.Gener
 
 - Contour lines: height and shape. Lines never cross: a dragged point stops at the next line.
 - Summits: name, height. A summit must be higher than the contours around it.
-- The ridge: the line over the summit that splits the sunlit side from the shaded side (see [UI 3.Core](UI---3.Core)).
+- The ridge: the line over the summit that splits the sunlit side from the shaded side (see [UI 3.Core](UI---2.Core)).
   Moving it recolours both sides.
 - Mobile: summit and contour fields; "Use my height" only where the map has none, since phone height is ±10 m.
 
@@ -182,19 +179,3 @@ On top of the map primitive states (see [UI 1.General 1.Components](UI---1.Gener
 - In the field: a rough outline with "what is it" and a note, a note on any object, or Mark for deletion.
 - At the desk: field items arrive in Changes under "From the field". Each opens over satellite imagery; the final
   object is drawn over the sketch and applied with "Apply and resolve".
-
-# Data
-
-- Every object has a stable ID: the OpenStreetMap ID where it comes from OSM, a local ID for objects added in the
-  editor. Every object has a stable ID, so any object can be added or deleted, not only places and roads. Example: Park
-  Gorica
-  is drawn as one new park around the separate woods pieces OpenStreetMap has there; the woods stay inside it and keep
-  matching later OpenStreetMap refreshes.
-- Buildings carry levels, material, year built, entrances and the places inside.
-- Roads carry the graph: end nodes and levels, traffic lights, turn restrictions, access and speed.
-- Towns and municipality borders are in the data; borders are shared edges, stored once.
-- Stops know their lines and side of the road; routes have ordered stops for each direction.
-- Not in the data yet: sketches and field notes (they are editor changes, not source data), energy class, display
-  numbers.
-- Keep compatible with OSM for future imports from it. Changes from the Editor have priority, no merge from OSM
-  overrides them.

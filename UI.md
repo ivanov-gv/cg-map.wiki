@@ -1,4 +1,8 @@
-# User Journeys
+# Core
+
+Map render for Web and Editor
+
+# Web - User Journeys
 
 1. Discover - see what's nearby
 2. Understand - get every detail about a place
@@ -10,7 +14,7 @@
 A user opens the map and sees:
 - Roads - street names, bridges with names, pavements, and paths. Every way to go or travel.
 - Buildings - addresses, shapes, and building types must be visible by colour.
-- Topography - any height change of 5+ metres must be clearly visible. If a road or a bridge is far above the ground, it must also be visible.
+- Topography - any height change of 20+ metres must be clearly visible. If a road or a bridge is far above the ground, it must also be visible.
 - Points of interest - businesses, landmarks, attractions, etc. Must not overcomplicate the map. A local cafe must not be visible on a country-wide scale.
 - Current position with an accuracy ring
 

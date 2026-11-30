@@ -11,7 +11,7 @@ Components are described in [UI 1.General 1.Components](UI---1.General---1.Compo
 
 Components:
 
-- Map (see [UI 3.Core](UI---3.Core).)
+- Map (see [UI 3.Core](UI---2.Core).)
 - Search Bar
 - Locate Button
 - Scale Bar
@@ -93,7 +93,7 @@ The flow has three steps: the results list, the modes panel and closing. A user 
 
 The person searches for a place or browses a category without losing the map.
 
-Choosing a result opens its place card (see [UI 2.Web 2.Understand](UI---2.Web---2.Understand)). The map moves only if
+Choosing a result opens its place card (see [UI 2.Web 2.Understand](UI---3.Web---2.Understand)). The map moves only if
 the chosen place is outside the focus zone: the inner 75% of the map area that no panel covers. If zoomed out too far,
 it also zooms in. The result list keeps its order while a place card is open.
 

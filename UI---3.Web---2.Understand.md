@@ -37,7 +37,7 @@ The person taps a map object, here a building, and sees its outline, addresses, 
 # 3. Search result → place card
 
 The person chooses a search result and gets the same details as a map selection, with the results kept.
-Search itself is described in [UI 2.Web 1.Discover](UI---2.Web---1.Discover).
+Search itself is described in [UI 2.Web 1.Discover](UI---3.Web---1.Discover).
 
 - A result opens the same card as tapping that place on the map.
 - The chosen result is highlighted on the map and in the list.

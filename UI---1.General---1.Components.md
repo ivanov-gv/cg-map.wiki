@@ -1,7 +1,15 @@
 # Components
 
-A list of components used in the apps. See the design
+A list of components used in the apps' interfaces on top of a map. See the design
 at [Penpot](https://design.penpot.app/?screen=workspace&team-id=110d30a4-9d92-80de-8008-f42c17065a4c&file-id=7b7d55f9-965b-8000-8008-f754733b081b&page-id=eab15485-9478-80fe-8008-f7544a91e419).
+
+# Highlights
+
+An app might highlight map objects in 3 ways:
+
+- Highlighted - when picked on Web app
+- Editable - when becomes editable in Editor
+- Changed - changed in Editor
 
 # Controls
 
@@ -13,8 +21,8 @@ at [Penpot](https://design.penpot.app/?screen=workspace&team-id=110d30a4-9d92-80
  OpenStreetMap
 ```
 
-A standard scale bar with an 'OpenStreetMap' license required line right under the scale bar, with the same background
-as the bar, consistent font and color. Height is half the height of the scale bar. It is part of the map and stays in
+A standard scale bar with an 'OpenStreetMap' licence required line right under the scale bar, with the same background
+as the bar, consistent font and colour. Height is half the height of the scale bar. It is part of the map and stays in
 the bottom-left corner on every screen and never moves. Any components may cover it.
 
 ## Icon Button
@@ -220,7 +228,8 @@ Pulled out:
 ```
 
 Along the bottom of the screen, centred in the map area. Screen-wide when the Left Dock is closed. If the Search panel's
-results are covering a card - then they must end right above the card, without covering it; otherwise the results use the
+results are covering a card - then they must end right above the card, without covering it; otherwise the results use
+the
 whole height. Has a visible (x) button that closes it.
 
 ### Mobile
@@ -234,7 +243,9 @@ one for screen readers.
 
 ### Flip
 
-Peek shows the header only, so the picked object stays in view. A tap opens Fullscreen, and the Icon Button turns into × and steps back on tap (Buttons first approach). Pulls are a second way to do the same: pull up opens Fullscreen, pull down steps back (Fullscreen -> Peek -> closed). A handle shows the card can be pulled.
+Peek shows the header only, so the picked object stays in view. A tap opens Fullscreen, and the Icon Button turns into ×
+and steps back on tap (Buttons first approach). Pulls are a second way to do the same: pull up opens Fullscreen, pull
+down steps back (Fullscreen -> Peek -> closed). A handle shows the card can be pulled.
 
 # Dock
 
@@ -332,60 +343,3 @@ On an Icon Button click:
 ```
 
 Click on x closes Left Dock.
-
-# Map Landmarks
-
-Symbols of the city, shown larger than an ordinary POI. Each has its own drawing, close to how the object really looks,
-placed on the object. Mostly transparent: light fills and thin outlines, with no
-circle, badge or background behind the icon. Other places and street labels give way to landmarks when they overlap.
-
-See the Penpot design.
-
-Special landmarks:
-
-- Millennium bridge
-- Hotel Podgorica
-
-# Map Primitives
-
-See the Penpot design.
-
-- Building
-- POI marker
-- Entrance
-- Street · major
-- Footpath - small, drawn quietly: a dotted line, not dashes
-- Steps
-- Bridge: deck over the canyon and water, dark deck edges
-- Park
-- Water
-- Meadow (area of interest)
-- Contour line (isoline) with its height label on the line.
-- Summit: dark triangle with name and height.
-
-Each has 3 states:
-
-- Default
-- Highlighted - when picked on Web app
-- Editable - when becomes editable in Editor
-
-## Footpaths
-
-```
-· · · · · · · · · ·
-```
-
-## Canyons and Cliffs
-
-A band on each bank, from the water up to the canyon rim, filled with one smooth gradient: darkest at the water,
-lightest at the rim. The rim is a thin line, almost the colour of the upper wall: it reads as an edge, not a border. The
-band is as wide as the canyon is deep. Where a bank is flat, it tapers to nothing.
-
-## Contour lines
-
-Thin and light. Every line has its height written on it with the number only. The line and its height are one unit,
-never apart. The digits follow the line, top facing uphill, with a small gap cut in the line under them. 
-
-
-
-

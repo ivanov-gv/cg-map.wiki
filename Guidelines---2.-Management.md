@@ -88,7 +88,7 @@ Your goal here - split the work into smaller reviewable parts and add a batch of
 
 Every idea must have its own Epic issue on GitHub and sub issues of Epic/Feature types, describing the changes per project per functionality. Do not mention which code to change, mention only outcomes you want to have. Every outcome must be easily reviewable on stage environments.
 
-Every task you create yourself is yours and only yours to review.
+Every task you're assigned to is yours and only yours for final review and decision.
 
 See [GitHub Issues](#github-issues) for more.
 
@@ -114,15 +114,15 @@ Skills and docs I wrote and use: https://github.com/ivanov-gv/agents
 Full code reviews can't keep up with the pace at which agents produce code. But you still can and totally must to:
 - Have a quick look at what's happening in the changes
 - Ask your agent follow-up questions about the PR
-- Preview the changes in a stage
+- Preview the changes in a stage or local environment
 
 You're ready to merge only if, after all the steps above, neither you nor your agents have any doubts about the PR.
 
 ## Final review and Hotfixes: Main -> Release
 
 Should anything goes wrong on Dev, Stage, Preprod or anywhere else:
-- If the corresponding Feature is not yet closed and its feature-brach is not merged - add a Bug as a sub-issue and fix it here
-- If the Feature had been closed and merged already - open Hotfix
+- If the corresponding Feature's branch is not merged - add a Bug as a sub-issue and fix it here
+- If the Feature had been merged already - open Hotfix
 
 For release playbook see Platform.  
 
@@ -150,15 +150,11 @@ Every issue must have:
 
 - Type
 - A label with the project it is attached to
-- The current milestone
+- Milestone
 - Proper hierarchy
-
-- A fix found after a Feature merged is a Task or Bug under that Feature. Its pull request targets main and the Feature
-  branch is not reopened.
 
 ## Epics
 
-- No attached pull requests
 - Might have a parent, but only of Epic type
 - Have either Features only or Epics only as its children
 - Imported into the Overview project
@@ -173,7 +169,7 @@ Every issue must have:
 
 ## Tasks or Bugs
 
-- May only have a Feature as a parent issue
+- May not have Epic as a parent issue
 - May only have sub-tasks as child issues
 
 ## Hotfixes
@@ -185,16 +181,16 @@ Every issue must have:
 - A PR must have a connected issue
 - One PR changes only one Project
 - No Task or Bug can have a PR straight into the default branch
-- Each Feature or Hotfix must have its own pull request or a stack of pull requests to main
+- Each Feature or Hotfix must have its own pull request or a stack of pull requests
 - Several Features under one Epic should be combined in a stack to be merged together
 - Pull request must be marked as draft if not ready for review and must not be marked when ready
 
 The owner reviews PRs into main. Agents prepare them: stacked, CI green, ready for review, with progress
-tracked on the Feature issues; they never close an Epic.
+tracked on its issues; they never close an Epic.
 
 Agents commit, open PRs and issues with the `contribute` CLI, so that they're authored by a separate bot account. Agents must
 never use `gh` with the owner's account for this, because GitHub doesn't let you approve your own PR, so the owner
-couldn't approve it. Every 
+couldn't approve it.
 
-- Feature or Epic Stacks - The owner approves, then the agent merges the whole stack at once with `gh stack merge`.
-- Bug and Task PRs into a Feature branch - The agent merges these itself once local tests and CI pass.
+- Anything that goes to the default branch - The owner approves, then the agent merges a pr or a stack all at once with `gh stack merge`.
+- Bug and Task PRs into a Feature or Hotfix branch - The agent merges these itself once local tests and CI pass.

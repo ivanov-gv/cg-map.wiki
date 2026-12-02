@@ -18,22 +18,27 @@ Guidelines:
 
 1. Format
     1. Data must be stored in a format that allows future updates from data sources, as well as exports, e.g. to OSM.
-       The format must remain compatible with OSM for future imports from it. Every object has a stable ID, so any object
+       The format must remain compatible with OSM for future imports from it. Every object has a stable ID, so any
+       object
        can be added or deleted.
     2. Repeated imports from data sources don't create duplicates. Imports must check objects' IDs.
     3. Creating patches or changesets and applying them must be part of the data design.
     4. Definitions are stored in packages/contracts.
     5. Data structures must be close to how they appear on the map.
-       For example, municipalities must be represented as polygons (because they are drawn as polygons), not borderlines.
-    6. Each object must have an OSM-compatible ID for imports and exports: the OpenStreetMap ID for objects imported from
-       OSM, or a local ID for objects added in the editor. Objects without an OSM ID receive a stable ID, preserved across
+       For example, municipalities must be represented as polygons (because they are drawn as polygons), not
+       borderlines.
+    6. Each object must have an OSM-compatible ID for imports and exports: the OpenStreetMap ID for objects imported
+       from
+       OSM, or a local ID for objects added in the editor. Objects without an OSM ID receive a stable ID, preserved
+       across
        repeated imports.
     7. An object may have several linked OSM IDs when objects are joined together.
     8. Merging two changes to the same fact about the same object must be flagged as a conflict.
     9. Local changes from the Editor always win over changes from external sources. This situation does not result in a
        conflict, but in a non-blocking warning. Changes from the Editor have priority; no merge from OSM
        overrides them.
-    10. No derivations, no duplicate representations, and no data computed from the current data: for example, a building
+    10. No derivations, no duplicate representations, and no data computed from the current data: for example, a
+        building
         that is also a Business (e.g. a hotel) is a building in buildings.json with business features.
 2. Structure
     1. Data is divided into files.
@@ -60,7 +65,8 @@ Things to check:
 
 - Land and water cover the entire surface without holes or overlaps
 - Slope shade is a polygon lying inside its green area, sharing common border parts
-- Every body of water owns its water areas. Clicking on a water area must show information about its body of water, and vise
+- Every body of water owns its water areas. Clicking on a water area must show information about its body of water, and
+  vise
   versa.
 
 ## Administrative division
@@ -71,7 +77,9 @@ Things to check:
 Things to check:
 
 - Countries don't overlap
-- Municipalities cover the entire surface of a country without holes or overlaps
+- Municipality polygons must not overlap. They follow the reviewed administrative boundaries and need not cover the
+  entire country. Some areas, e.g. Skadarsko Jezero, belong to no municipality. Preserve these unassigned
+  areas; do not extend municipality boundaries to fill them.
 
 ## Constructions
 
@@ -95,7 +103,7 @@ Things to check:
 
 - Railways, platforms, stations
 - Bus stops, routes
-    - Stops know their lines and side of the road; routes have ordered stops for each direction.
+    - Stops know which lines and directions serve them. Routes have ordered stops for each direction.
 
 ## Points
 

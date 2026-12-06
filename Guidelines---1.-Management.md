@@ -16,8 +16,8 @@ If you spot any differences between the code or the repository's documentation a
 If you spot any conflicting ideas within the Sources, you must flag them. You have most likely found a deep misconception that
 must be fixed before proceeding.
 
-**Dev** - a staging environment for reviewing the current state at the head of main. Every project is deployed exactly as
-it is on main, with all its dependencies from the same head commit. It serves as a preview environment for all changes made.
+**Dev** - a staging environment for reviewing the current state of main. Every project is deployed exactly as
+it is on main, with all its dependencies at the versions it pins. By default, a change in one project reaches another via explicit version bump. There might be exceptions for previews: core-demo is a preview project for Core and Data, which previews map-core and data from main's head.
 
 # Workflow
 

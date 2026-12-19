@@ -20,7 +20,6 @@ This is a monorepo of loosely connected projects.
 5. apps/web - the user-facing map app
 6. apps/editor - for internal use
 7. services/backend - the backend part
-8. services/transit-relay - a real-time transport relay for direct use by the apps
 
 Also:
 

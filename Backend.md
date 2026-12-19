@@ -165,7 +165,7 @@ Things to check:
 
 The backend knows how many spots are free in the public car parks of Podgorica.
 
-- ePodgorica reports 8 car parks (December 2026). The backend gives out the number of free spots for each of them.
+- ePodgorica reports car parks. The backend gives out the number of free spots for each of them.
 - 0 means that the car park is full. A number that ePodgorica doesn't know is not given out.
 - The car park itself, with its name, address and place, is map data. It stays on the map when its number is not
   available. See [Layers](Data---1.Layers).
@@ -183,7 +183,6 @@ Everything must cost 0 € a month.
 ```mermaid
 flowchart LR
     Pages[GitHub Pages] -->|app, map| Web[Web app]
-    City[ePodgorica] --> Home[Home server]
     Home -->|live data, every 13 seconds| Encore[Encore]
     Encore -->|live data, as a stream| Web
     City -.->|when the home server is silent| Encore
@@ -192,8 +191,7 @@ flowchart LR
 - **GitHub Pages** delivers the app and the map. It is free up to about 100 GB a month. The whole map is 41 MB.
 - **The home server** watches the buses and the car parks all the time, and sends what it sees to Encore. It only sends,
   so nothing at home is open to the internet.
-- **Encore** keeps the latest live data and answers the Web app. If the home server is silent, it asks ePodgorica
-  itself.
+- **Encore** keeps the latest live data and answers the Web app.
     - The data is saved: a restart doesn't lose it.
     - The data is consistent: everyone gets the same buses and the same numbers.
     - How it is stored and cached is decided in the implementation, as long as it stays within the free limits.
@@ -204,8 +202,6 @@ many streams can be open at once. Both must be tested before the rest is built.
 
 Things to check:
 
-- Turn the home server off: buses and car parks are still there. After a quiet time, the buses may have no direction for
-  about 13 seconds.
 - Restart Encore's part: the app connects again by itself, and the buses and their directions are still there.
 - Keep 10 streams open for an hour: Encore counts about 10 requests, not 36,000.
 - Turn Encore off: the map works, only live data is gone.

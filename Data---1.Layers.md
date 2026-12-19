@@ -7,7 +7,8 @@ Sources:
     - Terrain data from Copernicus DEM GLO-30 (30 m), licensed by ESA with attribution. Contour lines at 20 m intervals,
       sunlit and shaded slopes, and ridges are extracted from the terrain in the city of Podgorica.
 - Natural Earth
-- ePodgorica for transport
+- ePodgorica for public transport in Podgorica: the only source there. OpenStreetMap lines and stops are used only
+  where ePodgorica has no network.
 
 Coverage:
 

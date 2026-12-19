@@ -104,7 +104,8 @@ Things to check:
 
 - Railways, platforms, stations
 - Bus stops, routes
-    - Stops know which lines and directions serve them. Routes have ordered stops for each direction.
+    - A bus stop is a place, stored once with the other places. Stops know which lines and directions serve them.
+      Routes have ordered stops for each direction.
 
 ## Points
 

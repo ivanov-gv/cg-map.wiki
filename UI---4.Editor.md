@@ -162,6 +162,7 @@ Exactly one layer is active. The others stay visible as context. Changing layers
 
 # 12. Stops
 
+- A stop is a place with the bus-stop kind, stored once with the other places. Editing it here edits that place.
 - Fields: name, name in English, stop ID (from the transport import), side of the road, the lines that stop here.
 - Add: on a road; the stop snaps to the side clicked. Move: along the road.
 - Mobile: check a stop, move it, add one where the sign is.

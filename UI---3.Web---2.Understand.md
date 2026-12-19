@@ -32,7 +32,7 @@ The person taps a map object, here a building, and sees its outline, addresses, 
 
 - A tap on a bare building outline selects the building, not a place inside it.
 - Recorded entrances are marked on the outline, numbered according to their addresses.
-- Other objects (road, bridge, park, water, stop, a bare point) use the same card, with details that fit them.
+- Other objects (road, bridge, park, water, stop, a bare point, transport stops, etc.) use the same card, with details that fit them.
 
 # 3. Search result → place card
 

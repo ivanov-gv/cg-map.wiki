@@ -88,6 +88,7 @@ Things to check:
     - Buildings carry levels, material, year built, entrances and the places inside.
 - Bridges
 - Car parks
+  - Public car parks are places. Each ePodgorica car park is linked to its place, for its live number of free spots.
 
 ## Green areas
 
